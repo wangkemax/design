@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Form Inputs</title>
+<link rel="stylesheet" href="../colors_and_type.css">
+<style>
+  body { margin: 0; padding: 20px; background: var(--surface); display: grid; grid-template-columns: 1fr 1fr; gap: 14px 16px; font-family: var(--font-sans); }
+  label { font-size: 12px; font-weight: 500; color: var(--fg); display: block; margin-bottom: 6px; }
+  .field { font-family: inherit; font-size: 13px; width: 100%; padding: 8px 10px; border-radius: 6px; border: 1px solid var(--border-strong); background: white; color: var(--fg); box-sizing: border-box; }
+  .field:focus { outline: none; border-color: var(--feiliks-navy-500); box-shadow: 0 0 0 3px rgba(51,64,199,0.25); }
+  .err { border-color: var(--feiliks-red); }
+  .help { font-size: 11px; color: var(--fg-subtle); margin-top: 4px; }
+  .help.err { color: var(--feiliks-red); }
+  .check { display: flex; align-items: center; gap: 8px; font-size: 13px; color: var(--fg); }
+  .check input { accent-color: #1A2188; width: 15px; height: 15px; }
+</style>
+</head>
+<body>
+  <div>
+    <label>Waybill number</label>
+    <input class="field" placeholder="WB-FLK-20260419-…" value="WB-FLK-20260419-8831" style="font-family:var(--font-mono)">
+    <div class="help">Paste the full ID from the manifest.</div>
+  </div>
+  <div>
+    <label>Origin hub</label>
+    <select class="field"><option>Shanghai 上海</option><option>Shenzhen 深圳</option><option>Chengdu 成都</option></select>
+  </div>
+  <div>
+    <label>Destination</label>
+    <input class="field err" value="Invalid">
+    <div class="help err">Route not found. Check the waybill number.</div>
+  </div>
+  <div style="align-self:end; display: flex; flex-direction: column; gap: 8px;">
+    <label class="check"><input type="checkbox" checked> Use LNG truck (eco)</label>
+    <label class="check"><input type="checkbox"> Notify customer on dispatch</label>
+  </div>
+</body>
+</html>

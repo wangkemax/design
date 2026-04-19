@@ -1,0 +1,237 @@
+/* ==========================================================================
+   Feiliks Design System — Core Tokens
+   Colors, typography, spacing, radii, elevation.
+   Import once at the root of any Feiliks artifact.
+   ========================================================================== */
+
+/* -- Fonts ----------------------------------------------------------------- */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+
+:root {
+  /* ------- BRAND ---------------------------------------------------------- */
+  --feiliks-navy:       #1A2188;   /* primary wordmark blue */
+  --feiliks-navy-700:   #222A9F;
+  --feiliks-navy-500:   #3340C7;
+  --feiliks-navy-300:   #8189D9;
+  --feiliks-navy-100:   #E8EAF7;
+  --feiliks-navy-050:   #F3F4FB;
+
+  --feiliks-red:        #B51F24;   /* secondary — 飞力达 character red */
+  --feiliks-red-600:    #CC2A30;
+  --feiliks-red-100:    #FBE8E9;
+
+  /* ------- NEUTRALS ------------------------------------------------------- */
+  --ink-900: #0B0D1F;
+  --ink-800: #151834;
+  --ink-700: #262A47;
+  --ink-600: #3D4266;
+  --ink-500: #5B607E;
+  --ink-400: #878BA3;
+  --ink-300: #B6B9CB;
+  --ink-200: #D9DBE6;
+  --ink-150: #E5E7EF;
+  --ink-100: #EEEFF4;
+  --ink-050: #F7F8FB;
+  --ink-000: #FFFFFF;
+
+  /* ------- SEMANTIC (Operational) ---------------------------------------- */
+  --success:      #1E8E5C;   /* on-time, in-stock */
+  --success-050:  #E6F4EE;
+  --warning:      #C78A16;   /* at-risk, delayed */
+  --warning-050:  #FAF1DC;
+  --danger:       var(--feiliks-red);
+  --danger-050:   var(--feiliks-red-100);
+  --info:         var(--feiliks-navy-500);
+  --info-050:     var(--feiliks-navy-100);
+
+  /* Sustainability / carbon (brand is ESG-forward) */
+  --eco:          #2F7A54;
+  --eco-050:      #E6F0EA;
+
+  /* ------- SURFACES (Light) ---------------------------------------------- */
+  --bg:            var(--ink-050);
+  --surface:       var(--ink-000);
+  --surface-muted: var(--ink-050);
+  --surface-sunk:  var(--ink-100);
+
+  --fg:            var(--ink-900);
+  --fg-muted:      var(--ink-600);
+  --fg-subtle:     var(--ink-500);
+  --fg-disabled:   var(--ink-300);
+  --fg-on-brand:   var(--ink-000);
+
+  --border:        var(--ink-150);
+  --border-strong: var(--ink-200);
+  --border-focus:  var(--feiliks-navy-500);
+
+  /* ------- TYPE ---------------------------------------------------------- */
+  --font-sans: 'Inter', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, Consolas, monospace;
+  --font-cjk:  'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+
+  /* Type scale — compact for dense ops UIs */
+  --fs-xs:   11px;
+  --fs-sm:   12px;
+  --fs-base: 13px;
+  --fs-md:   14px;
+  --fs-lg:   16px;
+  --fs-xl:   18px;
+  --fs-2xl:  22px;
+  --fs-3xl:  28px;
+  --fs-4xl:  36px;
+  --fs-5xl:  48px;
+  --fs-6xl:  64px;
+
+  --lh-tight:  1.15;
+  --lh-snug:   1.3;
+  --lh-normal: 1.5;
+  --lh-loose:  1.7;
+
+  --fw-regular:  400;
+  --fw-medium:   500;
+  --fw-semibold: 600;
+  --fw-bold:     700;
+
+  --tracking-tight:  -0.02em;
+  --tracking-normal:  0;
+  --tracking-wide:    0.04em;
+  --tracking-wider:   0.08em;  /* for ALL-CAPS labels */
+
+  /* ------- SPACING (4px base) ------------------------------------------- */
+  --sp-0:  0;
+  --sp-1:  4px;
+  --sp-2:  8px;
+  --sp-3:  12px;
+  --sp-4:  16px;
+  --sp-5:  20px;
+  --sp-6:  24px;
+  --sp-8:  32px;
+  --sp-10: 40px;
+  --sp-12: 48px;
+  --sp-16: 64px;
+  --sp-20: 80px;
+  --sp-24: 96px;
+
+  /* ------- RADII -------------------------------------------------------- */
+  --r-xs:   2px;
+  --r-sm:   4px;
+  --r-md:   6px;
+  --r-lg:   8px;
+  --r-xl:   12px;
+  --r-2xl:  16px;
+  --r-pill: 999px;
+
+  /* ------- ELEVATION ---------------------------------------------------- */
+  --shadow-xs: 0 1px 2px rgba(11, 13, 31, 0.06);
+  --shadow-sm: 0 1px 2px rgba(11, 13, 31, 0.06), 0 1px 3px rgba(11, 13, 31, 0.04);
+  --shadow-md: 0 2px 4px rgba(11, 13, 31, 0.06), 0 4px 12px rgba(11, 13, 31, 0.06);
+  --shadow-lg: 0 4px 8px rgba(11, 13, 31, 0.06), 0 16px 32px rgba(11, 13, 31, 0.08);
+  --shadow-xl: 0 8px 16px rgba(11, 13, 31, 0.08), 0 32px 64px rgba(11, 13, 31, 0.12);
+
+  --ring-focus: 0 0 0 3px color-mix(in oklab, var(--feiliks-navy-500) 30%, transparent);
+
+  /* ------- MOTION ------------------------------------------------------- */
+  --dur-fast:   120ms;
+  --dur-base:   180ms;
+  --dur-slow:   280ms;
+  --ease-out:   cubic-bezier(0.2, 0.8, 0.2, 1);
+  --ease-in-out: cubic-bezier(0.4, 0, 0.2, 1);
+
+  /* ------- Z ------------------------------------------------------------ */
+  --z-base:    1;
+  --z-sticky:  100;
+  --z-modal:   1000;
+  --z-toast:   2000;
+}
+
+/* ==========================================================================
+   Semantic element defaults
+   ========================================================================== */
+html, body {
+  font-family: var(--font-sans);
+  font-size: var(--fs-base);
+  line-height: var(--lh-normal);
+  color: var(--fg);
+  background: var(--bg);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+h1, .h1 {
+  font-size: var(--fs-4xl);
+  line-height: var(--lh-tight);
+  font-weight: var(--fw-semibold);
+  letter-spacing: var(--tracking-tight);
+  color: var(--fg);
+}
+h2, .h2 {
+  font-size: var(--fs-3xl);
+  line-height: var(--lh-tight);
+  font-weight: var(--fw-semibold);
+  letter-spacing: var(--tracking-tight);
+}
+h3, .h3 {
+  font-size: var(--fs-2xl);
+  line-height: var(--lh-snug);
+  font-weight: var(--fw-semibold);
+  letter-spacing: -0.01em;
+}
+h4, .h4 {
+  font-size: var(--fs-xl);
+  line-height: var(--lh-snug);
+  font-weight: var(--fw-semibold);
+}
+h5, .h5 {
+  font-size: var(--fs-lg);
+  line-height: var(--lh-snug);
+  font-weight: var(--fw-semibold);
+}
+h6, .h6 {
+  font-size: var(--fs-md);
+  line-height: var(--lh-snug);
+  font-weight: var(--fw-semibold);
+}
+
+p, .p {
+  font-size: var(--fs-md);
+  line-height: var(--lh-normal);
+  color: var(--fg-muted);
+  margin: 0;
+}
+
+.eyebrow,
+.overline {
+  font-size: var(--fs-xs);
+  letter-spacing: var(--tracking-wider);
+  text-transform: uppercase;
+  font-weight: var(--fw-semibold);
+  color: var(--fg-subtle);
+}
+
+small, .small {
+  font-size: var(--fs-sm);
+  color: var(--fg-subtle);
+}
+
+code, kbd, pre, samp, .mono {
+  font-family: var(--font-mono);
+  font-size: 0.92em;
+  font-variant-ligatures: none;
+}
+
+.metric {
+  font-family: var(--font-sans);
+  font-variant-numeric: tabular-nums;
+  font-weight: var(--fw-semibold);
+  letter-spacing: var(--tracking-tight);
+}
+
+a {
+  color: var(--feiliks-navy);
+  text-decoration: none;
+}
+a:hover { text-decoration: underline; }
+
+::selection {
+  background: color-mix(in oklab, var(--feiliks-navy-500) 25%, transparent);
+}

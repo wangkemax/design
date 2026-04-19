@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Spacing Scale</title>
+<link rel="stylesheet" href="../colors_and_type.css">
+<style>
+  body { margin: 0; padding: 20px; background: var(--surface); font-family: var(--font-sans); }
+  .row { display: flex; align-items: center; gap: 10px; margin-bottom: 8px; font-size: 12px; color: var(--fg-muted); }
+  .bar { background: var(--feiliks-navy); height: 14px; border-radius: 2px; }
+  .tok { font-family: var(--font-mono); font-size: 11px; color: var(--fg); width: 64px; }
+  .px { color: var(--fg-subtle); margin-left: auto; font-family: var(--font-mono); font-size: 11px; }
+</style>
+</head>
+<body>
+  <div class="row"><span class="tok">--sp-1</span><span class="bar" style="width:4px"></span><span class="px">4px</span></div>
+  <div class="row"><span class="tok">--sp-2</span><span class="bar" style="width:8px"></span><span class="px">8px</span></div>
+  <div class="row"><span class="tok">--sp-3</span><span class="bar" style="width:12px"></span><span class="px">12px</span></div>
+  <div class="row"><span class="tok">--sp-4</span><span class="bar" style="width:16px"></span><span class="px">16px</span></div>
+  <div class="row"><span class="tok">--sp-6</span><span class="bar" style="width:24px"></span><span class="px">24px</span></div>
+  <div class="row"><span class="tok">--sp-8</span><span class="bar" style="width:32px"></span><span class="px">32px</span></div>
+  <div class="row"><span class="tok">--sp-12</span><span class="bar" style="width:48px"></span><span class="px">48px</span></div>
+  <div class="row"><span class="tok">--sp-16</span><span class="bar" style="width:64px"></span><span class="px">64px</span></div>
+</body>
+</html>

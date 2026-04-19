@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Cards</title>
+<link rel="stylesheet" href="../colors_and_type.css">
+<style>
+  body { margin: 0; padding: 20px; background: var(--bg); display: grid; grid-template-columns: 1fr 1fr; gap: 14px; font-family: var(--font-sans); }
+  .card { background: white; border: 1px solid var(--border); border-radius: 8px; padding: 16px; }
+  .card.hover { border-color: var(--border-strong); box-shadow: var(--shadow-md); }
+  .eyebrow { font-size: 10px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--fg-subtle); font-weight: 600; }
+  h3 { margin: 6px 0 0; font-size: 15px; font-weight: 600; color: var(--fg); }
+  p { margin: 6px 0 0; font-size: 13px; color: var(--fg-muted); line-height: 1.5; }
+  .meta { display: flex; gap: 10px; margin-top: 12px; font-size: 11px; color: var(--fg-subtle); font-family: var(--font-mono); }
+</style>
+</head>
+<body>
+  <div class="card">
+    <div class="eyebrow">Warehouse · Kunshan</div>
+    <h3>B2 Smart facility</h3>
+    <p>45,000 m² · AS/RS + AGV · 3-star green certified.</p>
+    <div class="meta"><span>UTIL 87%</span><span>PV 152 MWh/mo</span></div>
+  </div>
+  <div class="card hover">
+    <div class="eyebrow">Shipment</div>
+    <h3>SH-8831 · Shanghai → Shenzhen</h3>
+    <p>LNG truck · departs 14:30 CST · 1,458 km.</p>
+    <div class="meta"><span>ETA 19 Apr 09:15</span><span>-12% vs diesel</span></div>
+  </div>
+</body>
+</html>

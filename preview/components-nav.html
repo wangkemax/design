@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Nav</title>
+<link rel="stylesheet" href="../colors_and_type.css">
+<style>
+  body { margin: 0; padding: 0; background: white; font-family: var(--font-sans); display: flex; }
+  aside { width: 200px; border-right: 1px solid var(--border); padding: 14px 10px; min-height: 180px; background: var(--bg); }
+  .brand { display: flex; align-items: center; gap: 8px; padding: 4px 8px 16px; }
+  .brand img { height: 18px; }
+  .item { display: flex; align-items: center; gap: 10px; padding: 7px 10px; border-radius: 6px; font-size: 13px; color: var(--fg-muted); cursor: pointer; font-weight: 500; margin-bottom: 2px; }
+  .item.active { background: #E8EAF7; color: #1A2188; font-weight: 600; }
+  .item:hover:not(.active) { background: var(--ink-100); color: var(--fg); }
+  .ico { width: 16px; height: 16px; border-radius: 3px; background: currentColor; opacity: 0.7; flex: none; }
+  .section { font-size: 10px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--fg-subtle); font-weight: 600; padding: 14px 10px 6px; }
+  main { flex: 1; padding: 20px; }
+  .crumb { font-size: 12px; color: var(--fg-subtle); margin-bottom: 4px; }
+  .crumb a { color: var(--fg-subtle); }
+  .crumb .sep { margin: 0 6px; }
+  h1 { font-size: 22px; font-weight: 600; letter-spacing: -0.01em; margin: 0; }
+</style>
+</head>
+<body>
+  <aside>
+    <div class="brand"><img src="../assets/logo-full.png"></div>
+    <div class="item active"><span class="ico"></span>Overview</div>
+    <div class="item"><span class="ico"></span>Shipments</div>
+    <div class="item"><span class="ico"></span>Warehouses</div>
+    <div class="section">Sustainability</div>
+    <div class="item"><span class="ico"></span>Carbon</div>
+    <div class="item"><span class="ico"></span>Reports</div>
+  </aside>
+  <main>
+    <div class="crumb"><a>Ops</a><span class="sep">/</span><a>Shipments</a><span class="sep">/</span>SH-8831</div>
+    <h1>Shanghai → Shenzhen</h1>
+  </main>
+</body>
+</html>

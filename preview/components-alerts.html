@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Alerts</title>
+<link rel="stylesheet" href="../colors_and_type.css">
+<style>
+  body { margin: 0; padding: 20px; background: var(--surface); display: flex; flex-direction: column; gap: 10px; font-family: var(--font-sans); }
+  .alert { display: flex; gap: 12px; padding: 12px 14px; border-radius: 8px; border: 1px solid transparent; font-size: 13px; line-height: 1.45; }
+  .alert strong { display: block; font-weight: 600; margin-bottom: 2px; font-size: 13px; }
+  .alert.info { background: #F3F4FB; border-color: #E8EAF7; color: #1A2188; }
+  .alert.warn { background: #FAF1DC; border-color: #F0E0B6; color: #8A5F0E; }
+  .alert.err { background: #FBE8E9; border-color: #F4CFD1; color: #B51F24; }
+  .alert.eco { background: #E6F0EA; border-color: #C4DCCE; color: #2F7A54; }
+  .bar { width: 3px; align-self: stretch; border-radius: 2px; flex: none; background: currentColor; }
+  .body { color: var(--fg); flex: 1; }
+  .alert strong { color: currentColor; }
+</style>
+</head>
+<body>
+  <div class="alert info"><div class="bar"></div><div class="body"><strong>Dispatch queued</strong>Shipment SH-8831 leaves Shanghai hub at 14:30 CST.</div></div>
+  <div class="alert warn"><div class="bar"></div><div class="body"><strong>At risk — weather on G50</strong>Heavy rain forecast near Hefei. Consider rerouting via G42.</div></div>
+  <div class="alert err"><div class="bar"></div><div class="body"><strong>Route not found</strong>Check the waybill number. Expected format WB-FLK-YYYYMMDD-####.</div></div>
+  <div class="alert eco"><div class="bar"></div><div class="body"><strong>Carbon goal on track</strong>April reduction −12% vs diesel baseline across 60 LNG lanes.</div></div>
+</body>
+</html>

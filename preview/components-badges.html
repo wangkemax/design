@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Badges & Status</title>
+<link rel="stylesheet" href="../colors_and_type.css">
+<style>
+  body { margin: 0; padding: 20px; background: var(--surface); display: flex; flex-direction: column; gap: 12px; font-family: var(--font-sans); }
+  .row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+  .badge { display: inline-flex; align-items: center; gap: 6px; padding: 3px 9px; border-radius: 999px; font-size: 11px; font-weight: 600; line-height: 1.4; letter-spacing: 0.02em; }
+  .dot { width: 6px; height: 6px; border-radius: 50%; }
+  .ok { background: #E6F4EE; color: #1E8E5C; }
+  .ok .dot { background: #1E8E5C; }
+  .warn { background: #FAF1DC; color: #8A5F0E; }
+  .warn .dot { background: #C78A16; }
+  .err { background: #FBE8E9; color: #B51F24; }
+  .err .dot { background: #B51F24; }
+  .info { background: #E8EAF7; color: #1A2188; }
+  .info .dot { background: #1A2188; }
+  .neutral { background: var(--ink-100); color: var(--fg-muted); }
+  .eco { background: #E6F0EA; color: #2F7A54; }
+  .eco .dot { background: #2F7A54; }
+  .tag { font-family: var(--font-mono); font-size: 11px; font-weight: 500; padding: 2px 6px; border: 1px solid var(--border-strong); border-radius: 4px; color: var(--fg-muted); background: white; }
+  .lbl { font-size: 10px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--fg-subtle); font-weight: 600; width: 70px; }
+</style>
+</head>
+<body>
+  <div class="row"><span class="lbl">Status</span>
+    <span class="badge ok"><span class="dot"></span>On time</span>
+    <span class="badge warn"><span class="dot"></span>At risk</span>
+    <span class="badge err"><span class="dot"></span>Delayed</span>
+    <span class="badge info"><span class="dot"></span>In transit</span>
+    <span class="badge neutral">Draft</span>
+    <span class="badge eco"><span class="dot"></span>LNG · Low-carbon</span>
+  </div>
+  <div class="row"><span class="lbl">Tags</span>
+    <span class="tag">SH-01</span>
+    <span class="tag">KUN-B2</span>
+    <span class="tag">AS/RS</span>
+    <span class="tag">3-star Green</span>
+    <span class="tag">ISO 14001</span>
+  </div>
+</body>
+</html>

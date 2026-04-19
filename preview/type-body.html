@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Type — Body & UI</title>
+<link rel="stylesheet" href="../colors_and_type.css">
+<style>
+  body { margin: 0; padding: 20px 24px; background: var(--surface); }
+  .stack > * + * { margin-top: 12px; }
+  .spec { font-family: var(--font-mono); font-size: 10px; color: var(--fg-subtle); margin-left: 10px; font-weight: 400; letter-spacing: 0; }
+  .body-lg { font-size: 16px; line-height: 1.5; color: var(--fg); }
+  .body { font-size: 14px; line-height: 1.5; color: var(--fg-muted); }
+  .small { font-size: 12px; color: var(--fg-subtle); }
+  .eyebrow { font-size: 11px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--fg-subtle); }
+  .mono { font-family: var(--font-mono); font-size: 13px; color: var(--fg); letter-spacing: 0; }
+</style>
+</head>
+<body>
+  <div class="stack">
+    <div class="eyebrow">Eyebrow / Overline <span class="spec">11 / 600 / 0.08em</span></div>
+    <div class="body-lg">Lead body — a leading supply-chain partner in China. <span class="spec">16 / 400</span></div>
+    <div class="body">Body 14 — optimize warehouse operations, track carbon across lanes, and route shipments by cost or lead-time. <span class="spec">14 / 400</span></div>
+    <div class="small">Caption / small — last updated 14:32 CST <span class="spec">12 / 400</span></div>
+    <div class="mono">WB-FLK-20260419-8831 &nbsp; 31.2304° N, 121.4737° E <span class="spec">JetBrains Mono 13</span></div>
+  </div>
+</body>
+</html>

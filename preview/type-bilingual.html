@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Bilingual Type</title>
+<link rel="stylesheet" href="../colors_and_type.css">
+<style>
+  body { margin: 0; padding: 20px 24px; background: var(--surface); font-family: var(--font-sans); }
+  .stack > * + * { margin-top: 14px; }
+  .pair { display: flex; align-items: baseline; gap: 14px; }
+  .en { font-size: 22px; font-weight: 600; color: var(--fg); letter-spacing: -0.01em; }
+  .zh { font-size: 18px; font-weight: 500; color: var(--fg-muted); }
+  .caption { font-size: 11px; color: var(--fg-subtle); letter-spacing: 0.08em; text-transform: uppercase; font-weight: 600; }
+  .inline-zh { font-size: 14px; color: var(--fg); line-height: 1.6; }
+  .inline-zh span { color: var(--fg-subtle); font-size: 13px; }
+</style>
+</head>
+<body>
+  <div class="stack">
+    <div class="caption">Bilingual pairings</div>
+    <div class="pair"><span class="en">Shanghai</span><span class="zh">上海</span></div>
+    <div class="pair"><span class="en">Total throughput</span><span class="zh">总吞吐量</span></div>
+    <div class="inline-zh">Delivered to 昆山 warehouse at 14:32 CST. <span>(Kunshan)</span></div>
+  </div>
+</body>
+</html>

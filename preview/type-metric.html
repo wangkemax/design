@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Metric Type</title>
+<link rel="stylesheet" href="../colors_and_type.css">
+<style>
+  body { margin: 0; padding: 20px; background: var(--surface); display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 12px; }
+  .card { border: 1px solid var(--border); border-radius: var(--r-lg); padding: 14px 16px; }
+  .label { font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--fg-subtle); font-weight: 600; }
+  .v { font-variant-numeric: tabular-nums; font-weight: 600; letter-spacing: -0.02em; color: var(--fg); margin-top: 6px; font-size: 32px; line-height: 1; }
+  .u { font-size: 12px; color: var(--fg-subtle); margin-left: 4px; font-weight: 400; letter-spacing: 0; }
+  .delta { margin-top: 6px; font-size: 12px; font-weight: 500; font-variant-numeric: tabular-nums; }
+  .up { color: #1E8E5C; }
+  .down { color: #B51F24; }
+</style>
+</head>
+<body>
+  <div class="card"><div class="label">Turnover 2022</div><div class="v">¥6.72<span class="u">B</span></div><div class="delta up">↑ 12.4%</div></div>
+  <div class="card"><div class="label">Carbon saved</div><div class="v">1,296<span class="u">T/yr</span></div><div class="delta up">↑ 8.1%</div></div>
+  <div class="card"><div class="label">Delayed lanes</div><div class="v">3<span class="u">active</span></div><div class="delta down">↓ 1 since 08:00</div></div>
+</body>
+</html>

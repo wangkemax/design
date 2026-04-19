@@ -1,0 +1,186 @@
+/* Feiliks Slide Deck — shared slide styles
+   All slides sit inside a <deck-stage width="1920" height="1080">.
+   Design is 1920×1080; component handles scaling. */
+
+.slide {
+  position: absolute; inset: 0;
+  font-family: var(--font-sans);
+  color: var(--fg);
+  background: var(--ink-000);
+  overflow: hidden;
+  display: flex; flex-direction: column;
+  padding: 72px 96px;
+  box-sizing: border-box;
+}
+
+/* Corner brand mark — top-left on every slide */
+.brand-mark {
+  position: absolute; top: 48px; left: 96px;
+  display: flex; align-items: center; gap: 16px;
+  z-index: 2;
+}
+.brand-mark img { height: 28px; width: auto; display: block; }
+.brand-mark .brand-sep { width: 1px; height: 20px; background: var(--ink-200); }
+.brand-mark .brand-ctx {
+  font-size: 14px; letter-spacing: 0.08em; text-transform: uppercase;
+  font-weight: 600; color: var(--fg-subtle);
+}
+
+/* Slide footer — bottom bar */
+.slide-foot {
+  position: absolute; bottom: 40px; left: 96px; right: 96px;
+  display: flex; justify-content: space-between; align-items: center;
+  font-size: 13px; color: var(--fg-subtle); font-weight: 500;
+  letter-spacing: 0.04em;
+}
+.slide-foot .mono { font-family: var(--font-mono); }
+
+/* Slide eyebrow + headline pattern */
+.eyebrow-lg {
+  font-size: 18px; letter-spacing: 0.18em; text-transform: uppercase;
+  color: var(--feiliks-navy); font-weight: 700;
+}
+.headline {
+  font-size: 92px; line-height: 1.02; letter-spacing: -0.025em;
+  font-weight: 600; color: var(--fg); margin: 24px 0 0;
+  max-width: 20ch;
+}
+.headline .accent { color: var(--feiliks-red); }
+.subhead {
+  font-size: 28px; line-height: 1.35; font-weight: 400;
+  color: var(--fg-muted); margin-top: 32px; max-width: 36ch;
+}
+
+/* Title slide variant — navy background, white type */
+.slide.dark {
+  background: var(--feiliks-navy);
+  color: white;
+}
+.slide.dark .brand-mark .brand-sep { background: rgba(255,255,255,0.3); }
+.slide.dark .brand-mark .brand-ctx { color: rgba(255,255,255,0.7); }
+.slide.dark .slide-foot { color: rgba(255,255,255,0.55); }
+.slide.dark .headline { color: white; }
+.slide.dark .subhead { color: rgba(255,255,255,0.75); }
+.slide.dark .eyebrow-lg { color: #A5ADE8; }
+
+/* Section divider slide — huge numeric + label */
+.section-n {
+  font-size: 260px; line-height: 1; letter-spacing: -0.04em;
+  font-weight: 600; color: var(--feiliks-navy); font-variant-numeric: tabular-nums;
+}
+.slide.dark .section-n { color: white; opacity: 0.95; }
+.section-t {
+  font-size: 72px; line-height: 1.1; letter-spacing: -0.02em;
+  font-weight: 600; margin-top: 24px;
+}
+
+/* Metric slides */
+.metric-row {
+  display: grid; grid-template-columns: repeat(4, 1fr);
+  gap: 36px; margin-top: 72px;
+}
+.metric-row.three { grid-template-columns: repeat(3, 1fr); }
+.slide-metric {
+  border-top: 2px solid var(--feiliks-navy);
+  padding-top: 24px;
+}
+.slide.dark .slide-metric { border-top-color: #A5ADE8; }
+.slide-metric .sm-label {
+  font-size: 15px; letter-spacing: 0.12em; text-transform: uppercase;
+  font-weight: 600; color: var(--fg-subtle);
+}
+.slide.dark .slide-metric .sm-label { color: rgba(255,255,255,0.65); }
+.slide-metric .sm-value {
+  font-size: 80px; line-height: 1; letter-spacing: -0.03em;
+  font-weight: 600; font-variant-numeric: tabular-nums;
+  margin-top: 18px; color: var(--fg);
+}
+.slide.dark .slide-metric .sm-value { color: white; }
+.slide-metric .sm-unit {
+  font-size: 24px; color: var(--fg-subtle); font-weight: 400;
+  margin-left: 8px; letter-spacing: 0;
+}
+.slide-metric .sm-sub {
+  font-size: 17px; color: var(--fg-muted); margin-top: 14px;
+  line-height: 1.45;
+}
+.slide.dark .slide-metric .sm-sub { color: rgba(255,255,255,0.75); }
+
+/* Two-column content */
+.two-col {
+  display: grid; grid-template-columns: 1fr 1fr;
+  gap: 96px; margin-top: 64px; flex: 1;
+}
+.two-col.wide-left { grid-template-columns: 1.3fr 1fr; }
+
+/* Bullet list (large, breathing) */
+.slide-bullets { list-style: none; padding: 0; margin: 48px 0 0; }
+.slide-bullets li {
+  display: flex; gap: 20px; padding: 20px 0;
+  border-bottom: 1px solid var(--border);
+  font-size: 26px; line-height: 1.4;
+}
+.slide.dark .slide-bullets li { border-bottom-color: rgba(255,255,255,0.15); }
+.slide-bullets .n {
+  font-family: var(--font-mono); font-size: 18px;
+  color: var(--feiliks-navy); font-weight: 600; letter-spacing: 0;
+  padding-top: 6px; min-width: 32px;
+}
+.slide.dark .slide-bullets .n { color: #A5ADE8; }
+
+/* Values card grid (3x) */
+.values-grid {
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px;
+  margin-top: 72px; flex: 1;
+}
+.value-card {
+  border: 1px solid var(--border); border-radius: 12px;
+  padding: 40px 36px;
+  display: flex; flex-direction: column;
+  background: var(--ink-000);
+}
+.value-card .vc-label {
+  font-size: 15px; letter-spacing: 0.14em; text-transform: uppercase;
+  font-weight: 700; color: var(--feiliks-navy);
+}
+.value-card .vc-title {
+  font-size: 34px; line-height: 1.2; font-weight: 600;
+  letter-spacing: -0.01em; margin-top: 16px; color: var(--fg);
+}
+.value-card .vc-body {
+  font-size: 19px; line-height: 1.55; color: var(--fg-muted);
+  margin-top: 18px; flex: 1;
+}
+
+/* Map-ish visual for network slide */
+.net-map {
+  flex: 1; margin-top: 48px;
+  background: linear-gradient(180deg, #F7F8FB 0%, #EEEFF4 100%);
+  border-radius: 16px; position: relative; overflow: hidden;
+  border: 1px solid var(--border);
+}
+.net-map .legend {
+  position: absolute; left: 32px; bottom: 32px;
+  background: white; border: 1px solid var(--border);
+  border-radius: 10px; padding: 18px 22px;
+  display: flex; flex-direction: column; gap: 10px;
+  font-size: 16px; color: var(--fg-muted);
+}
+.net-map .legend .row { display: flex; align-items: center; gap: 12px; }
+.net-map .legend .dot { width: 12px; height: 12px; border-radius: 50%; }
+.net-map .legend .dot.t1 { background: var(--feiliks-navy); box-shadow: 0 0 0 4px rgba(26,33,136,0.15); }
+.net-map .legend .dot.t2 { background: var(--feiliks-navy-300); box-shadow: 0 0 0 4px rgba(129,137,217,0.2); }
+
+/* Closing / thanks slide */
+.closing-grid {
+  flex: 1; display: grid; grid-template-columns: 1.2fr 1fr;
+  gap: 80px; margin-top: auto; margin-bottom: 40px; align-items: end;
+}
+
+/* Eco gradient accent used on sustainability slides */
+.slide.eco {
+  background: linear-gradient(180deg, #F4F9F6 0%, #FFFFFF 60%);
+}
+.slide.eco .eyebrow-lg { color: var(--eco); }
+.slide.eco .slide-metric { border-top-color: var(--eco); }
+.slide.eco .slide-bullets .n { color: var(--eco); }

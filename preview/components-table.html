@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Table</title>
+<link rel="stylesheet" href="../colors_and_type.css">
+<style>
+  body { margin: 0; padding: 18px; background: white; font-family: var(--font-sans); }
+  table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  th { text-align: left; font-size: 10px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--fg-subtle); font-weight: 600; padding: 8px 10px; border-bottom: 1px solid var(--border); }
+  td { padding: 10px; border-bottom: 1px solid var(--border); color: var(--fg); font-variant-numeric: tabular-nums; }
+  tr.selected td { background: var(--ink-050); box-shadow: inset 2px 0 0 #1A2188; }
+  tr:hover td { background: var(--ink-050); }
+  .mono { font-family: var(--font-mono); font-size: 12px; }
+  .badge { display: inline-flex; align-items: center; gap: 5px; padding: 2px 8px; border-radius: 999px; font-size: 10px; font-weight: 600; }
+  .ok { background: #E6F4EE; color: #1E8E5C; }
+  .err { background: #FBE8E9; color: #B51F24; }
+  .dot { width: 5px; height: 5px; border-radius: 50%; }
+  .ok .dot { background: #1E8E5C; } .err .dot { background: #B51F24; }
+  .num { text-align: right; }
+</style>
+</head>
+<body>
+  <table>
+    <thead><tr><th>Waybill</th><th>Route</th><th>Status</th><th class="num">Distance</th><th class="num">ETA</th></tr></thead>
+    <tbody>
+      <tr class="selected"><td class="mono">WB-8831</td><td>Shanghai → Shenzhen</td><td><span class="badge ok"><span class="dot"></span>On time</span></td><td class="num">1,458 km</td><td class="num">09:15</td></tr>
+      <tr><td class="mono">WB-8832</td><td>Kunshan → Chengdu</td><td><span class="badge err"><span class="dot"></span>Delayed</span></td><td class="num">1,922 km</td><td class="num">+2h 10m</td></tr>
+      <tr><td class="mono">WB-8833</td><td>Shenyang → Beijing</td><td><span class="badge ok"><span class="dot"></span>On time</span></td><td class="num">699 km</td><td class="num">16:40</td></tr>
+    </tbody>
+  </table>
+</body>
+</html>

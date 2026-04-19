@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Semantic Colors</title>
+<link rel="stylesheet" href="../colors_and_type.css">
+<style>
+  body { margin: 0; padding: 20px; background: var(--surface); display: flex; flex-direction: column; gap: 10px; }
+  .row { display: flex; gap: 10px; }
+  .tile { flex: 1; display: flex; align-items: center; gap: 10px; padding: 10px 14px; border-radius: var(--r-md); border: 1px solid var(--border); }
+  .dot { width: 10px; height: 10px; border-radius: 50%; flex: none; }
+  .t { font-size: var(--fs-sm); font-weight: 600; color: var(--fg); }
+  .h { font-family: var(--font-mono); font-size: var(--fs-xs); color: var(--fg-subtle); margin-left: auto; }
+  .soft { padding: 8px 12px; border-radius: var(--r-md); font-size: var(--fs-sm); font-weight: 500; display: flex; align-items: center; gap: 8px; }
+</style>
+</head>
+<body>
+  <div class="row">
+    <div class="tile"><span class="dot" style="background:#1E8E5C"></span><span class="t">Success</span><span class="h">#1E8E5C</span></div>
+    <div class="tile"><span class="dot" style="background:#C78A16"></span><span class="t">Warning</span><span class="h">#C78A16</span></div>
+    <div class="tile"><span class="dot" style="background:#B51F24"></span><span class="t">Danger</span><span class="h">#B51F24</span></div>
+  </div>
+  <div class="row">
+    <div class="soft" style="background:#E6F4EE;color:#1E8E5C">✓ On time — 94%</div>
+    <div class="soft" style="background:#FAF1DC;color:#8A5F0E">⚠ At risk — 2 lanes</div>
+    <div class="soft" style="background:#FBE8E9;color:#B51F24">● Delayed — 3 shipments</div>
+  </div>
+</body>
+</html>
